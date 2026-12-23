@@ -1,0 +1,12 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trình soạn thảo
+.vscode/
+.idea/
+
+# Tệp tạm
+*.tmp
+*.log
